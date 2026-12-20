@@ -1,0 +1,219 @@
+{
+  "profiles": [
+    {
+      "quick_slots": 4,
+      "multiplier": 1,
+      "fraction": 0.05,
+      "cards": 1,
+      "slowdown": 1,
+      "offered_full_h": 31.25,
+      "full": {
+        "accepted": 239,
+        "refused": 0,
+        "accepted_per_h": 29.88,
+        "reject_pct": 0.0,
+        "p95": 51.5,
+        "p99": 51.5,
+        "gpu_wait95": 0
+      },
+      "quick": {
+        "accepted": 4788,
+        "refused": 0,
+        "accepted_per_h": 598.5,
+        "reject_pct": 0.0,
+        "p95": 0.65,
+        "p99": 0.65,
+        "gpu_wait95": 0
+      }
+    },
+    {
+      "quick_slots": 4,
+      "multiplier": 4,
+      "fraction": 0.05,
+      "cards": 1,
+      "slowdown": 1,
+      "offered_full_h": 125.0,
+      "full": {
+        "accepted": 999,
+        "refused": 0,
+        "accepted_per_h": 124.88,
+        "reject_pct": 0.0,
+        "p95": 51.5,
+        "p99": 51.5,
+        "gpu_wait95": 0
+      },
+      "quick": {
+        "accepted": 19106,
+        "refused": 15,
+        "accepted_per_h": 2388.25,
+        "reject_pct": 0.08,
+        "p95": 0.65,
+        "p99": 0.65,
+        "gpu_wait95": 0
+      }
+    },
+    {
+      "quick_slots": 4,
+      "multiplier": 10,
+      "fraction": 0.05,
+      "cards": 1,
+      "slowdown": 1,
+      "offered_full_h": 312.5,
+      "full": {
+        "accepted": 2432,
+        "refused": 7,
+        "accepted_per_h": 304.0,
+        "reject_pct": 0.29,
+        "p95": 53.507,
+        "p99": 65.586,
+        "gpu_wait95": 2.007
+      },
+      "quick": {
+        "accepted": 46497,
+        "refused": 879,
+        "accepted_per_h": 5812.12,
+        "reject_pct": 1.86,
+        "p95": 0.65,
+        "p99": 0.65,
+        "gpu_wait95": 0
+      }
+    },
+    {
+      "quick_slots": 4,
+      "multiplier": 10,
+      "fraction": 0.15,
+      "cards": 1,
+      "slowdown": 1,
+      "offered_full_h": 937.5,
+      "full": {
+        "accepted": 4779,
+        "refused": 2764,
+        "accepted_per_h": 597.38,
+        "reject_pct": 36.64,
+        "p95": 75.463,
+        "p99": 79.101,
+        "gpu_wait95": 23.963
+      },
+      "quick": {
+        "accepted": 41708,
+        "refused": 564,
+        "accepted_per_h": 5213.5,
+        "reject_pct": 1.33,
+        "p95": 0.65,
+        "p99": 0.65,
+        "gpu_wait95": 0
+      }
+    },
+    {
+      "quick_slots": 4,
+      "multiplier": 10,
+      "fraction": 0.15,
+      "cards": 2,
+      "slowdown": 1,
+      "offered_full_h": 937.5,
+      "full": {
+        "accepted": 7516,
+        "refused": 27,
+        "accepted_per_h": 939.5,
+        "reject_pct": 0.36,
+        "p95": 62.226,
+        "p99": 70.235,
+        "gpu_wait95": 10.726
+      },
+      "quick": {
+        "accepted": 41708,
+        "refused": 564,
+        "accepted_per_h": 5213.5,
+        "reject_pct": 1.33,
+        "p95": 0.65,
+        "p99": 0.65,
+        "gpu_wait95": 0
+      }
+    },
+    {
+      "quick_slots": 4,
+      "multiplier": 4,
+      "fraction": 0.05,
+      "cards": 1,
+      "slowdown": 2,
+      "offered_full_h": 125.0,
+      "full": {
+        "accepted": 997,
+        "refused": 2,
+        "accepted_per_h": 124.62,
+        "reject_pct": 0.2,
+        "p95": 99.5,
+        "p99": 112.494,
+        "gpu_wait95": 0
+      },
+      "quick": {
+        "accepted": 19106,
+        "refused": 15,
+        "accepted_per_h": 2388.25,
+        "reject_pct": 0.08,
+        "p95": 0.65,
+        "p99": 0.65,
+        "gpu_wait95": 0
+      }
+    },
+    {
+      "quick_slots": 4,
+      "multiplier": 10,
+      "fraction": 0.05,
+      "cards": 1,
+      "slowdown": 2,
+      "offered_full_h": 312.5,
+      "full": {
+        "accepted": 2195,
+        "refused": 244,
+        "accepted_per_h": 274.38,
+        "reject_pct": 10.0,
+        "p95": 144.668,
+        "p99": 155.798,
+        "gpu_wait95": 45.168
+      },
+      "quick": {
+        "accepted": 46497,
+        "refused": 879,
+        "accepted_per_h": 5812.12,
+        "reject_pct": 1.86,
+        "p95": 0.65,
+        "p99": 0.65,
+        "gpu_wait95": 0
+      }
+    },
+    {
+      "quick_slots": 8,
+      "multiplier": 10,
+      "fraction": 0.15,
+      "cards": 2,
+      "slowdown": 1,
+      "offered_full_h": 937.5,
+      "full": {
+        "accepted": 7516,
+        "refused": 27,
+        "accepted_per_h": 939.5,
+        "reject_pct": 0.36,
+        "p95": 62.226,
+        "p99": 70.235,
+        "gpu_wait95": 10.726
+      },
+      "quick": {
+        "accepted": 42272,
+        "refused": 0,
+        "accepted_per_h": 5284.0,
+        "reject_pct": 0.0,
+        "p95": 0.65,
+        "p99": 0.65,
+        "gpu_wait95": 0
+      }
+    }
+  ],
+  "kv_bytes_per_token": 57344,
+  "kv_slots": {
+    "4096": 54,
+    "8192": 27,
+    "16384": 13,
+    "32768": 6
+  }
+}

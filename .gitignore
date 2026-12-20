@@ -1,0 +1,9 @@
+.venv/
+.work/
+.models/
+.DS_Store
+__pycache__/
+*.sqlite*
+*.zip
+*.pdf
+run/
