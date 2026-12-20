@@ -1,5 +1,9 @@
 # Кадровое агентство. Локальная лаборатория
 
+**[Итоговый отчёт в PDF](https://github.com/Srgbhwwvb/recruitment-ai-lab/blob/main/report/report.pdf)** · [Скачать PDF](https://github.com/Srgbhwwvb/recruitment-ai-lab/raw/refs/heads/main/report/report.pdf) · [Скачать интерактивный HTML](https://github.com/Srgbhwwvb/recruitment-ai-lab/raw/refs/heads/main/report/report.html) · [Код и результаты трёх прогонов](https://github.com/Srgbhwwvb/recruitment-ai-lab/raw/refs/heads/main/report/recruitment-ai-lab.zip)
+
+Чтобы пользоваться оглавлением и переходами между 11 слайдами и заметками докладчика, откройте скачанный PDF в программе для чтения PDF. Для показа в браузере скачайте HTML и откройте его локально. Кнопка «Защита» запускает показ, стрелки переключают слайды, Esc возвращает к отчёту.
+
 Воспроизводимое приложение к учебному проекту. Все данные вымышлены. Только синтетика, без авторизации в ATS, генеративной модели и производственных подключений. Python 3.12. Проверено на macOS arm64, 8 логических CPU. Команды для macOS/Linux, запуск из корня проекта.
 
 ## Однократная подготовка с доступом в сеть
